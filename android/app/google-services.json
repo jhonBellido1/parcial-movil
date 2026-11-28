@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "740259516355",
+    "project_id": "app-parcial-4f2ce",
+    "storage_bucket": "app-parcial-4f2ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740259516355:android:c350b7970c6f04d7327776",
+        "android_client_info": {
+          "package_name": "com.example.app_parcial"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "740259516355-j6oa0nh0qdfsdgn9ri4ei0pnq0h7rn0a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDEW9m7n_ocaZD4xo1LjtGfMggrdilSGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "740259516355-j6oa0nh0qdfsdgn9ri4ei0pnq0h7rn0a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
