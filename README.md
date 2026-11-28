@@ -36,6 +36,12 @@ En Firebase Console, habilita Email/Password, Google y Facebook. Para Google
 en Android, registra la huella SHA-1 de la clave de depuración en la app
 Android de Firebase y vuelve a descargar `android/app/google-services.json`.
 
+En **Authentication > Método de acceso** puedes comprobar el estado de cada
+proveedor. En esta captura, correo/contraseña, Google y Facebook aparecen
+habilitados:
+
+![Proveedores habilitados en Firebase Authentication](docs/screenshots/firebase-auth-providers.png)
+
 ## Configuración de Facebook
 
 El App ID y el Client Token de Meta son valores de configuración del cliente;
